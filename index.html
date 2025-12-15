@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AI Teacher - Intelligent Telegram Bot Tutor</title>
+    <meta name="description" content="AI Teacher is your personal AI-powered tutor on Telegram. Get personalized lessons, interactive quizzes, and instant feedback to accelerate your learning."/>
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="AI Teacher - Intelligent Telegram Bot Tutor"/>
+    <meta property="og:description" content="AI Teacher is your personal AI-powered tutor on Telegram. Get personalized lessons, interactive quizzes, and instant feedback to accelerate your learning."/>
+    <meta property="og:url" content="https://www.onspace.ai"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="OnSpace.AI"/>
+    <meta property="og:image" content="https://cdn-ai.onspace.ai/onspace/project/screenshot/online/pre-site/9beq56.jpg"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="AI Teacher - Intelligent Telegram Bot Tutor"/>
+    <meta name="twitter:description" content="AI Teacher is your personal AI-powered tutor on Telegram. Get personalized lessons, interactive quizzes, and instant feedback to accelerate your learning."/>
+    <meta name="twitter:image" content="https://cdn-ai.onspace.ai/onspace/project/screenshot/online/pre-site/9beq56.jpg"/>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        accent: '#ec4899',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-sm shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white text-xl font-bold">AI</span>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">AI Teacher</span>
+                </div>
+                <a href="http://t.me/AI_SmartTeacherBot" target="_blank" class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all duration-300 hover:scale-105">
+                    Start Learning →
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="inline-block bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                🤖 AI-Powered Learning on Telegram
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                Your Personal AI Tutor, <br/>
+                <span class="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Always Available</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+                Learn at your own pace with personalized lessons, interactive quizzes, and instant AI-powered feedback—all within Telegram.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="http://t.me/AI_SmartTeacherBot" target="_blank" class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:shadow-xl transition-all duration-300 hover:scale-105 inline-flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.008-1.252-.242-1.865-.442-.752-.245-1.349-.374-1.297-.789.027-.216.324-.437.892-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.121.098.155.23.171.324.016.094.036.308.02.475z"></path>
+                    </svg>
+                    Open in Telegram
+                </a>
+                <button onclick="scrollToFeatures()" class="border-2 border-indigo-500 text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all duration-300">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                <div class="text-5xl font-bold text-indigo-600 mb-2">24/7</div>
+                <div class="text-gray-600 font-semibold">Always Available</div>
+            </div>
+            <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                <div class="text-5xl font-bold text-purple-600 mb-2">∞</div>
+                <div class="text-gray-600 font-semibold">Unlimited Questions</div>
+            </div>
+            <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                <div class="text-5xl font-bold text-pink-600 mb-2">AI</div>
+                <div class="text-gray-600 font-semibold">Powered Learning</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
+                Everything You Need to <span class="text-indigo-600">Excel</span>
+            </h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                A complete learning ecosystem designed to help you master any subject
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Personalized Learning</h3>
+                <p class="text-gray-600">
+                    AI adapts to your knowledge level with initial assessments and adjusts difficulty as you progress.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Rich Content Library</h3>
+                <p class="text-gray-600">
+                    Access comprehensive lessons with text, images, videos, and interactive materials for all learning styles.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-pink-500 to-red-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Interactive Quizzes</h3>
+                <p class="text-gray-600">
+                    Test your knowledge with engaging quizzes and receive instant feedback with detailed explanations.
+                </p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Progress Tracking</h3>
+                <p class="text-gray-600">
+                    Monitor your development with detailed reports showing strengths, weaknesses, and achievements.
+                </p>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-teal-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Gamification</h3>
+                <p class="text-gray-600">
+                    Earn points, unlock badges, and compete on leaderboards to stay motivated and engaged.
+                </p>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <div class="w-14 h-14 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Smart Reminders</h3>
+                <p class="text-gray-600">
+                    Schedule study reminders and notifications to build consistent learning habits.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="bg-gradient-to-br from-indigo-600 to-purple-700 py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">
+                    Start Learning in 3 Simple Steps
+                </h2>
+                <p class="text-xl text-indigo-100 max-w-2xl mx-auto">
+                    Get started with AI Teacher in less than a minute
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-3xl font-bold text-indigo-600">1</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Open Telegram</h3>
+                    <p class="text-indigo-100">
+                        Click the button to open AI Teacher bot in your Telegram app
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-3xl font-bold text-purple-600">2</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Start Chat</h3>
+                    <p class="text-indigo-100">
+                        Send /start to begin your personalized learning journey
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <span class="text-3xl font-bold text-pink-600">3</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Start Learning</h3>
+                    <p class="text-indigo-100">
+                        Choose lessons, take quizzes, and ask questions anytime
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="http://t.me/AI_SmartTeacherBot" target="_blank" class="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl transition-all duration-300 hover:scale-105 inline-flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.008-1.252-.242-1.865-.442-.752-.245-1.349-.374-1.297-.789.027-.216.324-.437.892-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.121.098.155.23.171.324.016.094.036.308.02.475z"></path>
+                    </svg>
+                    Get Started Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Conversation -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                See AI Teacher in Action
+            </h2>
+            <p class="text-xl text-gray-600">
+                Example conversation showing personalized AI tutoring
+            </p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-2xl p-8 space-y-6">
+            <!-- Student Message -->
+            <div class="flex justify-end">
+                <div class="bg-indigo-500 text-white rounded-2xl rounded-tr-sm px-6 py-3 max-w-md">
+                    <p>What is a variable in programming?</p>
+                </div>
+            </div>
+
+            <!-- AI Response -->
+            <div class="flex justify-start">
+                <div class="bg-gray-100 rounded-2xl rounded-tl-sm px-6 py-4 max-w-md">
+                    <p class="font-semibold text-indigo-600 mb-2">AI Teacher</p>
+                    <p class="text-gray-800">
+                        Great question! 🎯 A variable is like a labeled box where you can store information in your program.
+                        <br/><br/>
+                        For example, imagine a box labeled &#34;age&#34; that contains the number 25. You can look at what&#39;s inside (read), change it (update), or use it in calculations.
+                        <br/><br/>
+                        <strong>Example:</strong><br/>
+                        <code class="bg-gray-200 px-2 py-1 rounded">age = 25</code><br/>
+                        <code class="bg-gray-200 px-2 py-1 rounded">name = &#34;Alice&#34;</code>
+                        <br/><br/>
+                        Would you like to try creating your own variable? 💪
+                    </p>
+                </div>
+            </div>
+
+            <!-- Student Message -->
+            <div class="flex justify-end">
+                <div class="bg-indigo-500 text-white rounded-2xl rounded-tr-sm px-6 py-3 max-w-md">
+                    <p>Yes! How do I create one?</p>
+                </div>
+            </div>
+
+            <!-- AI Response -->
+            <div class="flex justify-start">
+                <div class="bg-gray-100 rounded-2xl rounded-tl-sm px-6 py-4 max-w-md">
+                    <p class="font-semibold text-indigo-600 mb-2">AI Teacher</p>
+                    <p class="text-gray-800">
+                        Perfect! Here&#39;s how to create a variable:
+                        <br/><br/>
+                        1️⃣ Choose a name (like &#34;score&#34;, &#34;username&#34;, &#34;total&#34;)<br/>
+                        2️⃣ Use the = sign<br/>
+                        3️⃣ Provide a value
+                        <br/><br/>
+                        <strong>Try this:</strong><br/>
+                        <code class="bg-gray-200 px-2 py-1 rounded">favorite_color = &#34;blue&#34;</code><br/>
+                        <code class="bg-gray-200 px-2 py-1 rounded">points = 100</code>
+                        <br/><br/>
+                        Now it&#39;s your turn! Create a variable called &#34;my_name&#34; with your name. What would that look like? 🤔
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-3xl p-12 md:p-16 text-center shadow-2xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">
+                Ready to Transform Your Learning?
+            </h2>
+            <p class="text-xl text-indigo-100 mb-10 max-w-2xl mx-auto">
+                Join thousands of students already learning smarter with AI Teacher on Telegram
+            </p>
+            <a href="http://t.me/AI_SmartTeacherBot" target="_blank" class="bg-white text-indigo-600 px-10 py-5 rounded-full font-bold text-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 inline-flex items-center">
+                <svg class="w-7 h-7 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.008-1.252-.242-1.865-.442-.752-.245-1.349-.374-1.297-.789.027-.216.324-.437.892-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.121.098.155.23.171.324.016.094.036.308.02.475z"></path>
+                </svg>
+                Start Learning Free
+            </a>
+            <p class="text-indigo-100 mt-6 text-sm">
+                No signup required • Available 24/7 • Completely free
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="flex items-center justify-center space-x-2 mb-4">
+                    <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white text-xl font-bold">AI</span>
+                    </div>
+                    <span class="text-2xl font-bold text-white">AI Teacher</span>
+                </div>
+                <p class="mb-6">Your intelligent learning companion on Telegram</p>
+                <div class="border-t border-gray-800 pt-6">
+                    <p class="text-sm">
+                        Built with ❤️ on OnSpace.AI • Powered by AI • © 2025 AI Teacher
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToFeatures() {
+            document.getElementById('features').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+
+</body></html>
